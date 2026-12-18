@@ -7,7 +7,7 @@ Aplicació web per a l'alumnat de **1r de CFGM de Farmàcia i Parafarmàcia (FAR
 ## Què fa
 
 - **10 seccions del treball** (Prepara't → Estudia). Cada secció té les seves tasques i cada tasca és un assistent de preguntes curtes que genera un **prompt professional RCTFL** (Rol, Context, Tasca, Format, Límits) adaptat a l'eina triada (ChatGPT, Claude, Gemini, Perplexity, Gemini Notebook, generadors d'imatge i vídeo…).
-- **Bateria de 47 plantilles en fitxer pla** (`data/sections.js`): generar prompts **no fa servir IA** ni connexió.
+- **Bateria de 53 plantilles en fitxer pla** (`data/sections.js`): generar prompts **no fa servir IA** ni connexió.
 - **El projecte de l'alumne** (sentit, malaltia amb terme MeSH, públic, tipus de solució) s'omple una vegada i s'aplica a tots els prompts.
 - **Prompt editable**, variants (més curt, més detallat, per a un professional, pas a pas) i puntuació local de qualitat.
 - **«Com continuar»** després de cada prompt i suggeriments al tauler.
@@ -44,7 +44,7 @@ tests/   check.mjs
 ## Proves
 
 ```
-npm test        # valida dades i genera les 366 combinacions plantilla × eina
+npm test        # valida dades i genera les 408 combinacions plantilla × eina
 python3 -m http.server 8000
 ```
 

@@ -18,7 +18,7 @@ Demanar bé a la IA cada part del treball, sense saber prompting: l'app pregunta
 ## Decisions (desembre 2026)
 - Comptes al navegador + fitxer de guardats signat per canviar d'ordinador. Sense base de dades.
 - Sense seguiment ni avaluació del professor dins l'app.
-- Bateria de prompts en fitxer pla (47 plantilles, 10 seccions). Sense IA per generar.
+- Bateria de prompts en fitxer pla (53 plantilles, 10 seccions). Sense IA per generar.
 - Guia IA amb DeepSeek V4.1 Flash via OpenRouter, interruptor a la capçalera, activada per defecte.
 - Interfície només en català; l'alumne tria si vol la resposta de la IA en català o castellà.
 

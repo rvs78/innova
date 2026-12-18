@@ -1,6 +1,6 @@
 # 001 · Tasques
 
-- [x] Dades: seccions i 47 plantilles, preguntes, 64 eines, sentits i MeSH, models, webs
+- [x] Dades: seccions i 53 plantilles, preguntes, 64 eines, sentits i MeSH, models, webs
 - [x] Motor RCTFL, adaptadors per eina, variants i avaluació
 - [x] Entrada (logos, autor, contrasenya, càrrega de guardats)
 - [x] Tauler, seccions, assistent, resultat, biblioteca, eines, compara, compte

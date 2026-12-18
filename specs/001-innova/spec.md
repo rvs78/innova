@@ -13,7 +13,7 @@
 
 ## Criteris d'acceptació
 - Cap base de dades; funciona sense connexió excepte la guia IA.
-- Les 47 plantilles × totes les eines del seu grup generen prompts sense variables buides (`npm test`).
+- Les 53 plantilles × totes les eines del seu grup generen prompts sense variables buides (`npm test`).
 - El fitxer de guardats es valida i avisa si s'ha modificat fora de l'app.
 - La guia IA no rep mai nom ni correu; el servidor rebutja dades personals.
 - Sense desbordament horitzontal a 360 px.
