@@ -87,7 +87,8 @@ export default async function handler(req, res) {
   const ip = (req.headers['x-forwarded-for'] || '').split(',')[0] || 'x';
   if (limita(ip)) return res.status(429).json({ error: 'Massa preguntes seguides. Espera un minut.' });
 
-  const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+  let b = req.body || {};
+  if (typeof b === 'string') { try { b = JSON.parse(b || '{}'); } catch { return res.status(400).json({ error: 'Petició no vàlida.' }); } }
   const mode = b.mode === 'revisa' ? 'revisa' : 'guia';
   const context = String(b.context || '').slice(0, 600);
   const missatges = (Array.isArray(b.missatges) ? b.missatges : []).slice(-6)
